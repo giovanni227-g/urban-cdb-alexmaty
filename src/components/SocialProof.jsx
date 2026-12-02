@@ -42,7 +42,7 @@ export default function SocialProof() {
 
         <footer className="mt-12 pt-8 pb-24 md:pb-0">
           <p className="font-body text-neutral-400 text-xs text-center">
-            © Alex &amp; Maty, Urban CDB Salon · Via Francesco Arnaldi 108/112, 80126 Napoli
+            © Alex &amp; Maty, Urban CDB Salon · Via Francesco Arnaldi 108/112, 80126 Pianura, Napoli
             {' · '}
             <a href="/privacy" className="inline-block py-2 underline underline-offset-2 hover:text-white transition-colors">
               Privacy Policy

@@ -31,7 +31,7 @@ export default function Hero() {
         <p
           className={`max-w-[calc(100vw-2.5rem)] font-body text-neutral-300 text-sm sm:text-base md:text-lg leading-snug tracking-wide [animation-delay:500ms] ${base}`}
         >
-          Parrucchiere &middot; Estetica &middot; Solarium, Napoli dal 2001
+          Parrucchiere a Pianura, Napoli, dal 2001 &middot; Estetica &middot; Solarium
         </p>
 
         <div

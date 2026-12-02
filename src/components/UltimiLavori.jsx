@@ -112,6 +112,9 @@ function PhotoCell({ item, cell, featured = false }) {
         sizes="(min-width: 1152px) 556px, (min-width: 768px) 48vw, 92vw"
         alt={item.alt}
         loading="lazy"
+        decoding="async"
+        width={item.width}
+        height={item.height}
         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
       />
       <div className="absolute inset-0 bg-black/10 group-hover:bg-black/28 transition-colors duration-300" />

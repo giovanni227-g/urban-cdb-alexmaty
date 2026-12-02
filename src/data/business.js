@@ -4,7 +4,8 @@ export const BUSINESS = {
   phone: '0815883171',
   phoneDisplay: '081 588 3171',
   address: 'Via Francesco Arnaldi 108/112, 80126 Napoli',
-  mapsQuery: 'Via+Francesco+Arnaldi+108,+80126+Napoli',
+  neighborhood: 'Pianura',
+  mapsQuery: 'Urban CDB Alex & Maty, Via Francesco Arnaldi 108/112, 80126 Napoli',
   ratingDisplay: '4,8',
   reviewsCount: '31',
   since: '2001',
@@ -19,7 +20,7 @@ export const waLinkFor = (text) =>
 
 export const WA_LINK_BARE = `https://wa.me/${BUSINESS.whatsappNumber}`
 
-export const MAPS_URL = `https://maps.google.com/?q=${BUSINESS.mapsQuery}`
+export const MAPS_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(BUSINESS.mapsQuery)}`
 
 export const TRUST_MARKERS = [
   `${BUSINESS.ratingDisplay} Google`,

@@ -44,10 +44,15 @@ export default function Pacchetti() {
           </p>
         </div>
 
-        <div className="flex gap-8 border-b border-white/10 mb-6">
+        <div className="flex gap-8 border-b border-white/10 mb-6" role="tablist" aria-label="Listino servizi">
           {TABS.map((t) => (
             <button
               key={t.id}
+              id={`tab-${t.id}`}
+              type="button"
+              role="tab"
+              aria-selected={tab === t.id}
+              aria-controls={`panel-${t.id}`}
               onClick={() => setTab(t.id)}
               className={`font-display uppercase tracking-widest text-sm pb-3 border-b-2 -mb-px transition-colors duration-200 cursor-pointer ${
                 tab === t.id
@@ -60,12 +65,14 @@ export default function Pacchetti() {
           ))}
         </div>
 
-        {tab === 'pacchetti' && (
-          <div
-            key="pacchetti"
-            className="grid sm:grid-cols-2 gap-3"
-            style={{ animation: 'tabFadeIn 0.35s ease both' }}
-          >
+        <div
+          id="panel-pacchetti"
+          role="tabpanel"
+          aria-labelledby="tab-pacchetti"
+          hidden={tab !== 'pacchetti'}
+          className="grid sm:grid-cols-2 gap-3"
+          style={{ animation: 'tabFadeIn 0.35s ease both' }}
+        >
             {packages.map((pkg, i) => (
               <Reveal
                 key={i}
@@ -109,15 +116,16 @@ export default function Pacchetti() {
                 </a>
               </Reveal>
             ))}
-          </div>
-        )}
+        </div>
 
-        {tab === 'menu' && (
-          <div
-            key="menu"
-            className="border-t border-white/20 pt-4"
-            style={{ animation: 'tabFadeIn 0.35s ease both' }}
-          >
+        <div
+          id="panel-menu"
+          role="tabpanel"
+          aria-labelledby="tab-menu"
+          hidden={tab !== 'menu'}
+          className="border-t border-white/20 pt-4"
+          style={{ animation: 'tabFadeIn 0.35s ease both' }}
+        >
             <ul className="md:columns-2 md:gap-10">
               {menuBellezza.map((item, i) => (
                 <li
@@ -143,8 +151,7 @@ export default function Pacchetti() {
                 </li>
               ))}
             </ul>
-          </div>
-        )}
+        </div>
 
         <div className="mt-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-t border-white/[0.06] pt-6">
           <p className="font-body text-neutral-400 text-sm">

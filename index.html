@@ -11,8 +11,8 @@
          build da scripts/prerender.mjs con i nomi file con hash. -->
     <!--hero-preload-->
 
-    <title>Alex &amp; Maty | Parrucchiere a Napoli dal 2001</title>
-    <meta name="description" content="Alex &amp; Maty, Urban CDB Salon: parrucchiere, estetica e solarium a Napoli dal 2001. Pacchetti colore, taglio e piega con prezzi chiari. Prenota su WhatsApp." />
+    <title>Parrucchiere a Pianura, Napoli | Alex &amp; Maty</title>
+    <meta name="description" content="Alex &amp; Maty è il parrucchiere a Pianura, Napoli, attivo dal 2001. Taglio, colore, piega, trattamenti, estetica e solarium. Prenota su WhatsApp." />
     <meta name="author" content="Alex &amp; Maty, Urban CDB Salon" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="__SITE_URL__/" />
@@ -21,18 +21,18 @@
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="it_IT" />
     <meta property="og:site_name" content="Alex &amp; Maty, Urban CDB Salon" />
-    <meta property="og:title" content="Alex &amp; Maty | Parrucchiere a Napoli dal 2001" />
-    <meta property="og:description" content="Parrucchiere, estetica e solarium a Napoli dal 2001. Stile metropolitano, cura artigianale." />
+    <meta property="og:title" content="Parrucchiere a Pianura, Napoli | Alex &amp; Maty" />
+    <meta property="og:description" content="Parrucchiere a Pianura dal 2001: taglio, colore, piega, trattamenti, estetica e solarium." />
     <meta property="og:url" content="__SITE_URL__/" />
     <meta property="og:image" content="__SITE_URL__/og-image.jpg" />
     <meta property="og:image:secure_url" content="__SITE_URL__/og-image.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Interno del salone Alex &amp; Maty a Napoli, con gli specchi tondi retroilluminati" />
+    <meta property="og:image:alt" content="Interno del salone Alex &amp; Maty a Pianura, Napoli, con gli specchi tondi retroilluminati" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Alex &amp; Maty | Parrucchiere a Napoli dal 2001" />
-    <meta name="twitter:description" content="Parrucchiere, estetica e solarium a Napoli dal 2001. Stile metropolitano, cura artigianale." />
+    <meta name="twitter:title" content="Parrucchiere a Pianura, Napoli | Alex &amp; Maty" />
+    <meta name="twitter:description" content="Parrucchiere a Pianura dal 2001: taglio, colore, piega, trattamenti, estetica e solarium." />
     <meta name="twitter:image" content="__SITE_URL__/og-image.jpg" />
 
     <!-- Dati strutturati per la ricerca locale (solo dati reali del salone) -->
@@ -40,12 +40,15 @@
       {
         "@context": "https://schema.org",
         "@type": "HairSalon",
+        "@id": "__SITE_URL__/#salone",
         "name": "Alex & Maty, Urban CDB Salon",
-        "description": "Parrucchiere, estetica e solarium a Napoli dal 2001.",
+        "alternateName": "Urban CDB Alex & Maty",
+        "description": "Parrucchiere a Pianura, Napoli, attivo dal 2001. Taglio, colore, piega, trattamenti, estetica e solarium.",
         "url": "__SITE_URL__/",
         "image": "__SITE_URL__/og-image.jpg",
         "telephone": "+390815883171",
         "foundingDate": "2001",
+        "priceRange": "€3–€100",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Via Francesco Arnaldi 108/112",
@@ -54,6 +57,17 @@
           "addressRegion": "NA",
           "addressCountry": "IT"
         },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 40.856914,
+          "longitude": 14.166462
+        },
+        "areaServed": {
+          "@type": "Place",
+          "name": "Pianura, Napoli",
+          "sameAs": "https://it.wikipedia.org/wiki/Pianura_(Napoli)"
+        },
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=Urban%20CDB%20Alex%20%26%20Maty%2C%20Via%20Francesco%20Arnaldi%20108%2F112%2C%2080126%20Napoli",
         "openingHoursSpecification": [
           {
             "@type": "OpeningHoursSpecification",
@@ -62,7 +76,24 @@
             "closes": "19:00"
           }
         ],
-        "sameAs": ["https://www.instagram.com/alexematy_urbancdb"]
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Servizi capelli e bellezza",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Taglio donna" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Taglio uomo" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Piega" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Colore capelli" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Effetti luce" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Trattamenti capelli" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Estetica" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Solarium" } }
+          ]
+        },
+        "sameAs": [
+          "https://www.instagram.com/alexematy_urbancdb",
+          "https://www.facebook.com/urban.cdb.alexmaty"
+        ]
       }
     </script>
 

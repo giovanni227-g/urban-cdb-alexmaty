@@ -28,3 +28,8 @@ assets-source/
 *.njsproj
 *.sln
 *.sw?
+
+# Local working folders
+alexmaty.it-audit/
+foto negozio/
+git-hello/

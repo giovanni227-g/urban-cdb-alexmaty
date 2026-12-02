@@ -17,8 +17,11 @@ function seo() {
       const robots = ['User-agent: *', 'Allow: /', ...(SITE_URL ? [`Sitemap: ${SITE_URL}/sitemap.xml`] : [])].join('\n') + '\n'
       this.emitFile({ type: 'asset', fileName: 'robots.txt', source: robots })
       if (!SITE_URL) return
-      const lastmod = new Date().toISOString().slice(0, 10)
-      const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${SITE_URL}/</loc><lastmod>${lastmod}</lastmod></url>\n</urlset>\n`
+      // `lastmod` va dichiarato solo quando rappresenta un aggiornamento sostanziale
+      // della pagina. Si può impostare in deploy come YYYY-MM-DD; altrimenti si omette.
+      const lastmod = process.env.SITEMAP_LASTMOD
+      const lastmodXml = /^\d{4}-\d{2}-\d{2}$/.test(lastmod || '') ? `<lastmod>${lastmod}</lastmod>` : ''
+      const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${SITE_URL}/</loc>${lastmodXml}</url>\n</urlset>\n`
       this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: sitemap })
     },
   }

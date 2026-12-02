@@ -13,8 +13,8 @@ import salon4 from '../assets/img/salon-4.jpg'
 import salon4Sm from '../assets/img/salon-4-sm.jpg'
 
 const SALON_PHOTOS = [
-  { src: salon1, srcSet: `${salon1Sm} 700w, ${salon1} 1200w`, alt: 'Postazioni del salone Alex & Maty a Napoli con specchi tondi retroilluminati' },
-  { src: salon2, srcSet: `${salon2Sm} 700w, ${salon2} 1200w`, alt: 'Interno del salone Urban CDB Salon a Napoli' },
+  { src: salon1, srcSet: `${salon1Sm} 700w, ${salon1} 1200w`, alt: 'Postazioni del salone Alex & Maty a Pianura, Napoli, con specchi tondi retroilluminati' },
+  { src: salon2, srcSet: `${salon2Sm} 700w, ${salon2} 1200w`, alt: 'Interno del salone Urban CDB Alex & Maty a Pianura, Napoli' },
   { src: salon3, srcSet: `${salon3Sm} 700w, ${salon3} 1200w`, alt: 'Area lavaggio e postazioni del salone Urban CDB Salon' },
   { src: salon4, srcSet: `${salon4Sm} 700w, ${salon4} 1200w`, alt: 'Dettaglio degli ambienti del salone Alex & Maty' },
 ]
@@ -79,7 +79,7 @@ export default function ChiSiamoContatti() {
             <div className="mb-8" />
 
             <p className="font-body text-neutral-300 text-base leading-relaxed mb-5">
-              Alex &amp; Maty lavora a Napoli dal 2001: taglio, colore, trattamenti, estetica
+              Alex &amp; Maty lavora nel quartiere Pianura di Napoli dal 2001: taglio, colore, trattamenti, estetica
               e solarium in un salone costruito intorno a cura, ascolto e risultato finale.
             </p>
             <p className="font-body text-neutral-400 text-sm leading-relaxed mb-8">
@@ -107,7 +107,7 @@ export default function ChiSiamoContatti() {
                 Prenoti, arrivi, ti siedi.
               </p>
               <p className="font-body text-neutral-400 text-sm leading-relaxed">
-                Il salone è in Via Francesco Arnaldi 108/112. Per appuntamenti rapidi usa WhatsApp,
+                Il salone è a Pianura, in Via Francesco Arnaldi 108/112. Per appuntamenti rapidi usa WhatsApp,
                 per raggiungerci apri direttamente la mappa.
               </p>
             </div>
@@ -134,7 +134,7 @@ export default function ChiSiamoContatti() {
               <Reveal delay={160} y={14}>
                 <p className="font-display text-white text-[10px] tracking-widest uppercase mb-2">Indirizzo</p>
                 <p className="font-body text-neutral-400 text-sm leading-relaxed">
-                  Via F. Arnaldi 108/112<br />80126 Napoli
+                  Via F. Arnaldi 108/112<br />80126 Pianura, Napoli
                 </p>
               </Reveal>
               <Reveal delay={240} y={14}>
@@ -170,6 +170,9 @@ export default function ChiSiamoContatti() {
                   sizes="(min-width: 1152px) 540px, (min-width: 768px) 46vw, 92vw"
                   alt={photo.alt}
                   loading="lazy"
+                  decoding="async"
+                  width="1200"
+                  height="900"
                   className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-500 ${
                     i === photoIdx ? 'opacity-100 ken-burns' : 'opacity-0'
                   }`}
