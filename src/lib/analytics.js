@@ -22,3 +22,9 @@ export const trackServiceClick = (serviceName) =>
 
 export const trackInstagramClick = (section) =>
   trackEvent('instagram_click', { section })
+
+export const trackCallClick = (position) =>
+  trackEvent('call_click', { position })
+
+export const trackDirectionsClick = (position) =>
+  trackEvent('directions_click', { position })

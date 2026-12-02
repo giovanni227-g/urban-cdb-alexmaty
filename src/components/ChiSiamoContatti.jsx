@@ -1,7 +1,7 @@
 import { useState, useCallback, useRef } from 'react'
 import { useFadeUp } from '../hooks/useFadeUp'
-import { BUSINESS, WA_LINK_BARE, MAPS_URL } from '../data/business'
-import { trackWhatsAppClick } from '../lib/analytics'
+import { BUSINESS, WA_LINK, MAPS_URL } from '../data/business'
+import { trackWhatsAppClick, trackCallClick, trackDirectionsClick } from '../lib/analytics'
 import Reveal from './Reveal'
 import salon1 from '../assets/img/salon-1.jpg'
 import salon1Sm from '../assets/img/salon-1-sm.jpg'
@@ -115,14 +115,14 @@ export default function ChiSiamoContatti() {
             <div className="grid grid-cols-2 gap-x-6 gap-y-6 pt-4">
               <Reveal delay={0} y={14}>
                 <p className="font-display text-white text-[10px] tracking-widest uppercase mb-2">Telefono</p>
-                <a href={`tel:${BUSINESS.phone}`} className="font-body text-neutral-300 hover:text-white text-sm transition-colors">
+                <a href={`tel:${BUSINESS.phone}`} onClick={() => trackCallClick('contatti')} className="font-body text-neutral-300 hover:text-white text-sm transition-colors">
                   {BUSINESS.phoneDisplay}
                 </a>
               </Reveal>
               <Reveal delay={80} y={14}>
                 <p className="font-display text-white text-[10px] tracking-widest uppercase mb-2">WhatsApp</p>
                 <a
-                  href={WA_LINK_BARE}
+                  href={WA_LINK}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackWhatsAppClick('contatti')}
@@ -219,6 +219,7 @@ export default function ChiSiamoContatti() {
               href={MAPS_URL}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => trackDirectionsClick('contatti')}
               className="inline-flex items-center gap-2.5 border border-white/15 text-neutral-300 hover:text-white font-body text-sm px-5 py-3 rounded transition-colors hover:bg-white/5 w-fit"
             >
               <span className="text-white/70"><MapPinIcon /></span>
